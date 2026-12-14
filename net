@@ -1,0 +1,12 @@
+#ifndef SOCKET_CLIENT_H
+#define SOCKET_CLIENT_H
+
+#include "common.h"
+#include <string>
+
+bool startSocketChat(const std::string& ip, const std::string& name);
+bool sendSocketMsg(const std::string& text);
+void stopSocketChat();
+extern void deliverIncoming(const ChatMessage& msg);
+
+#endif
