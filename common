@@ -1,0 +1,15 @@
+#ifndef COMMON_H
+#define COMMON_H
+
+#define SERVER_PORT 8080
+#define MAX_CLIENTS 10
+#define MAX_NAME_LEN 50
+#define MAX_MSG_LEN 512
+
+struct ChatMessage {
+    char sender[MAX_NAME_LEN];
+    char content[MAX_MSG_LEN];
+    int msg_id;
+};
+
+#endif
